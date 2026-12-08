@@ -50,6 +50,19 @@ Tested on 1,023 buildings the models had never seen:
 
 ![Water use by property type](figures/04_water_use_by_type.png)
 
+## Limitations and Next Steps
+
+- 84% of the properties are multifamily housing, so estimates for rare property types are less reliable.
+- Energy use comes from the same year, so the model estimates water use after the year ends; it does not forecast it.
+- Next steps: validate the model on another reporting year, check the buildings with the largest errors, and add more non-residential properties.
+
+## What I Learned
+
+- Real-world data needs a lot of cleaning: only 3,408 of 6,249 records were usable.
+- Checking the distribution first matters. A log transformation turned weak linear relationships into clearer ones and removed impossible negative predictions.
+- A model should always be compared with a simple baseline to prove that it adds value.
+- Results must be honest: our model is good for ranking buildings, not for exact estimates.
+
 ## Repository structure
 
 ```
@@ -84,3 +97,7 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, seaborn and Jupyter.
 - Tamim Alothman
 - Talal Alshehri
 - Saud Alshehab
+
+## My Role
+
+I led the exploratory data analysis: statistical summaries, univariate and bivariate plots, correlation heatmaps, the boxplot by property type and the pairplot, together with their interpretation. In the final presentation, I presented the model comparison and explained why Lasso was chosen.
