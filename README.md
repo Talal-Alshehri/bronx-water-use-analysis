@@ -7,7 +7,7 @@ Group project for **ISE 291: Introduction to Data Science**, King Fahd Universit
 
 ![Predicted vs actual water use](figures/05_predicted_vs_actual.png)
 
-## The problem
+## Objectives
 
 A city cannot inspect every building, and a large building naturally uses more water than a small one. The useful question is how much water a building *should* use given its type, size, age and energy use. Buildings far above that estimate are the first candidates for meter checks or leak inspections.
 
@@ -19,7 +19,7 @@ A city cannot inspect every building, and a large building naturally uses more w
 - **Target:** yearly water use (thousand gallons).
 - **Inputs (10):** property type, neighborhood (NTA), floor area, building age, occupancy, number of buildings, site EUI, electricity use, natural gas use and number of energy meters.
 
-## Approach
+## Methodology
 
 1. **Data quality and cleaning:** removed records with no water reading (2,566), partial meters or zero readings (201), and exact duplicates or conflicting property IDs (74).
 2. **Exploratory analysis:** summary statistics, univariate and bivariate plots, correlation heatmaps, boxplots and a pairplot.
